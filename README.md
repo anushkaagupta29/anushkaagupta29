@@ -4,6 +4,23 @@
   <img alt="Anushka Gupta" src="https://raw.githubusercontent.com/anushkaagupta29/anushkaagupta29/main/light.svg">
 </picture>
 
+## About
+
+CS undergrad at MIT Manipal (B.Tech CSE, graduating May 2029), drawn to quant finance, risk and the maths behind decisions. I build things where money and data have to be right.
+
+- **Rank 1 of 1,791** in ACET 2026 (Institute of Actuaries of India); IAI student member, starting CS1
+- Writing a systematic review of pre-processing diagnostics for proxy bias in credit scoring
+- Open to **Summer 2027 internships** in quant research and trading, risk and actuarial analytics, and data science
+
+## Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [ShiftKart](https://github.com/anushkaagupta29/shiftkart) | Shift-staffing marketplace for India. Double-entry ledger with per-shift escrow, and booking that stays correct when 1,000 workers accept a 50-slot shift at once. 294 automated tests. | TypeScript, Fastify, Postgres |
+| [Customer Churn Intelligence](https://github.com/anushkaagupta29/customer-churn-dashboard) | Random Forest churn model (AUC 0.816) with per-customer SHAP reasons and a live Tableau dashboard. Class-balanced weights lifted recall on churners from 0.47 to 0.62. | Python, scikit-learn, SHAP, SQL, Tableau |
+| [Business Health Monitor](https://github.com/anushkaagupta29/business-health-monitor) | Five years of P&L for Zomato, Nykaa and Paytm, SQL window-function diagnostics, and Gemini-written health briefings. | Python, SQLite, Gemini API |
+| [Portfolio](https://anushkaagupta29.github.io) | My MIT Manipal hostel room as a low-poly 3D scene; every object opens a project. | three.js |
+
 <!-- ============ STATS CARDS ============ -->
 <!-- Pointed at your self-hosted instance: github-readme-stats-hazel-five-56.vercel.app -->
 
@@ -15,8 +32,6 @@
 </div>
 
 <!-- ============ CONTRIBUTION SNAKE ============ -->
-<!-- Only appears once .github/workflows/snake.yml has run green at least once
-     and created the "output" branch - see SETUP-CHECKLIST.md Phase 3. -->
 
 <div align="center">
 <picture>
@@ -29,15 +44,15 @@
 <!-- ============ BADGES ============ -->
 
 <div align="center">
+<a href="https://anushkaagupta29.github.io">
+ <img src="https://img.shields.io/badge/Portfolio-0A101F?style=for-the-badge&logo=githubpages&logoColor=A78BFA&labelColor=0A101F" alt="Portfolio" />
+</a>
+&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/anushka-gupta-9a06a439b/">
  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 &nbsp;&nbsp;
 <a href="mailto:anushkaguptacoreinbox@gmail.com">
  <img src="https://img.shields.io/badge/Email-0A101F?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=0A101F" alt="Email" />
-</a>
-&nbsp;&nbsp;
-<a href="#">
- <img src="https://img.shields.io/badge/Portfolio-0A101F?style=for-the-badge&logo=vercel&logoColor=A78BFA&labelColor=0A101F" alt="Portfolio (coming soon)" />
 </a>
 </div>
